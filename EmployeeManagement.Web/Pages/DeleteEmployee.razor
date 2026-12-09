@@ -1,0 +1,33 @@
+@page "/deleteemployee/{id:int}"
+@inject IEmployeeService EmployeeService
+@inject NavigationManager Navigation
+
+@if (employee == null)
+{
+    <div class="spinner-border"></div>
+}
+else
+{
+    <h3>Delete Employee</h3>
+    <p>Supprimer @employee.FirstName @employee.LastName ?</p>
+    <button class="btn btn-danger" @onclick="Confirm">Delete</button>
+    <a href="EmployeeList" class="btn btn-secondary">Cancel</a>
+    <p class="text-danger">@message</p>
+}
+
+@code {
+    [Parameter] public int Id { get; set; }
+    private Employee? employee;
+    private string? message;
+
+    protected override async Task OnInitializedAsync() =>
+        employee = await EmployeeService.GetEmployee(Id);
+
+    private async Task Confirm()
+    {
+        if (await EmployeeService.DeleteEmployee(Id))
+            Navigation.NavigateTo("EmployeeList");
+        else
+            message = "Échec de la suppression.";
+    }
+}

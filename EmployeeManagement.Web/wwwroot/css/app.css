@@ -1,0 +1,1 @@
+.card-img-top { height: 250px; object-fit: contain; } .valid.modified { outline: 1px solid green; } .invalid, .validation-message { color: red; }

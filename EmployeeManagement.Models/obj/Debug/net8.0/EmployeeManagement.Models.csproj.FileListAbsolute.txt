@@ -1,0 +1,12 @@
+C:\Omaima LTI\IPSAS\3eme_annee\.net\EmployeeManagement\EmployeeManagement.Models\bin\Debug\net8.0\EmployeeManagement.Models.deps.json
+C:\Omaima LTI\IPSAS\3eme_annee\.net\EmployeeManagement\EmployeeManagement.Models\bin\Debug\net8.0\EmployeeManagement.Models.dll
+C:\Omaima LTI\IPSAS\3eme_annee\.net\EmployeeManagement\EmployeeManagement.Models\bin\Debug\net8.0\EmployeeManagement.Models.pdb
+C:\Omaima LTI\IPSAS\3eme_annee\.net\EmployeeManagement\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Omaima LTI\IPSAS\3eme_annee\.net\EmployeeManagement\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.AssemblyInfoInputs.cache
+C:\Omaima LTI\IPSAS\3eme_annee\.net\EmployeeManagement\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.AssemblyInfo.cs
+C:\Omaima LTI\IPSAS\3eme_annee\.net\EmployeeManagement\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.csproj.CoreCompileInputs.cache
+C:\Omaima LTI\IPSAS\3eme_annee\.net\EmployeeManagement\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.dll
+C:\Omaima LTI\IPSAS\3eme_annee\.net\EmployeeManagement\EmployeeManagement.Models\obj\Debug\net8.0\refint\EmployeeManagement.Models.dll
+C:\Omaima LTI\IPSAS\3eme_annee\.net\EmployeeManagement\EmployeeManagement.Models\obj\Debug\net8.0\EmployeeManagement.Models.pdb
+C:\Omaima LTI\IPSAS\3eme_annee\.net\EmployeeManagement\EmployeeManagement.Models\obj\Debug\net8.0\ref\EmployeeManagement.Models.dll
+C:\Omaima LTI\IPSAS\3eme_annee\.net\EmployeeManagement\EmployeeManagement.Models\obj\Debug\net8.0\Employee.4483E687.Up2Date

@@ -1,0 +1,6 @@
+wwwroot\css\app.css
+wwwroot\images\john.svg
+wwwroot\images\mary.svg
+wwwroot\images\sam.svg
+wwwroot\images\sara.svg
+wwwroot\index.html
